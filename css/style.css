@@ -1,0 +1,394 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+section {
+  width: 100%;
+  height: 100vh;
+  background: #293462;
+  border: 2px solid lightgray;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.first__hmw {
+  background-color: #f3ac3c;
+}
+
+.second__hmw {
+  background-color: #6592cf;
+}
+
+.third__hmw {
+  background-color: #6592cf;
+}
+
+.forth__hmw {
+  background-color: black;
+}
+
+.fifth__hmw {
+  background-color: black;
+}
+
+.sixth__hmw {
+  background-color: rgb(13, 13, 13);
+}
+.ice {
+  width: 250px;
+  height: 400px;
+  background: #fff1c1;
+  border-radius: 200px 200px 90px 90px;
+}
+.stick {
+  width: 60px;
+  height: 110px;
+  background: coral;
+  margin: 0 auto;
+  border-radius: 0 0 30px 30px;
+}
+.shadow {
+  width: 100%;
+  height: 20px;
+  background: rgb(152, 71, 41);
+}
+
+.main {
+  width: 600px;
+  height: 600px;
+  background-color: rgb(2, 2, 154);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.second {
+  width: 400px;
+  height: 400px;
+  background-color: rgb(139, 139, 240);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: rotate(20deg);
+}
+
+.third {
+  width: 200px;
+  height: 200px;
+  background-color: rgb(6, 6, 149);
+  transform: rotate(20);
+  transform: rotate(25deg);
+}
+
+.oval {
+  width: 250px;
+  height: 400px;
+  background: rgb(139, 139, 240);
+  border-radius: 200px 200px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: end;
+  gap: 10px;
+}
+
+.train {
+  width: 80px;
+  height: 50px;
+  background-color: #293462;
+}
+
+.train__second {
+  width: 120px;
+}
+
+.train__third {
+  width: 150px;
+}
+
+.train__forth {
+  width: 180px;
+}
+
+.inner {
+  width: 400px;
+  height: 400px;
+  background-color: #1a4341;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  text-align: end;
+}
+
+.inner div {
+  width: 190px;
+  height: 190px;
+  background-color: #998235;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: end;
+}
+
+.inner div div {
+  width: 90px;
+  height: 90px;
+  background-color: #f3ac3c;
+}
+
+.second__hmw div {
+  width: 800px;
+  height: 400px;
+  background-color: #243d83;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.second__hmw div div {
+  width: 400px;
+  height: 400px;
+  background-color: #eeb850;
+  border-radius: 1800px;
+  border: 130px solid #243d83;
+  outline: 120px solid #6592cf;
+  z-index: 1;
+}
+
+.full__wrapper {
+  width: 800px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  /* border: 1px solid red; */
+}
+
+.third__hmw .first__part {
+  width: 100%;
+  height: 100%;
+  /* border: 1px solid red; */
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  text-align: center;
+  gap: 150px;
+}
+
+.third__hmw div .first__sircle,
+.third__hmw div .second__sircle {
+  width: 200px;
+  height: 200px;
+  border-radius: 150px;
+  border: 40px solid #243d83;
+}
+
+.third__hmw .second__part {
+  width: 100%;
+  height: 100%;
+  /* border: 1px solid red; */
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.third__hmw .second__part .circle__mouth {
+  width: 200px;
+  height: 200px;
+  border: 40px solid #243d83;
+  border-radius: 150px;
+}
+
+.third__hmw .middle__rectangle {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.third__hmw .middle__rectangle div {
+  width: 600px;
+  height: 210px;
+  background-color: #6592cf;
+  position: absolute;
+  bottom: 24%;
+  transform: translateY(20);
+}
+
+.forth__hmw .inner__one {
+  width: 400px;
+  height: 300px;
+  background-color: #293462;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.forth__hmw div .inner__oval {
+  width: 200px;
+  height: 200px;
+  border-radius: 150px;
+  background-color: wheat;
+  display: flex;
+  flex-direction: row;
+  align-items: end;
+  justify-content: end;
+  overflow: hidden;
+  position: relative;
+}
+
+.forth__hmw div .inner__oval .first__one {
+  width: 50px;
+  height: 80px;
+  background-color: rgb(255, 95, 84);
+  transform: rotate(-47deg);
+  position: absolute;
+  right: 60%;
+  bottom: -10%;
+}
+
+.forth__hmw div .inner__oval .second__one {
+  width: 140px;
+  height: 100px;
+  background-color: rgb(255, 96, 84);
+  transform: rotate(-50deg);
+}
+
+.fifth__hmw .fifth__inner {
+  width: 400px;
+  height: 300px;
+  background-color: #293462;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fifth__hmw .fifth__inner .head {
+  width: 200px;
+  height: 200px;
+  background-color: rgb(255, 96, 84);
+  border-radius: 150px 150px 80px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.head .last {
+  width: 40px;
+  height: 20px;
+  background-color: wheat;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.head .eyes {
+  width: 100%;
+  height: 100px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+.head .hairs {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.head .hair__firt {
+  width: 80px;
+  height: 80px;
+  border-radius: 35px 70px;
+  background-color: wheat;
+  left: 50%;
+
+  top: -15%;
+  position: absolute;
+}
+
+.head .hair__second {
+  width: 80px;
+  height: 80px;
+  border-radius: 70px 35px;
+  background-color: wheat;
+  position: absolute;
+  top: -15%;
+  left: 10%;
+}
+
+.head .eyes .eye {
+  width: 60px;
+  height: 60px;
+  border-radius: 150px;
+  background-color: wheat;
+}
+
+.mountain__backg {
+  width: 400px;
+  height: 300px;
+  background-color: #191919;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle__mountain {
+  width: 150px;
+  height: 200px;
+  border-radius: 150px 150px 50px 50px;
+  background-color: #f2ad43;
+  position: relative;
+  overflow: hidden;
+}
+
+.first__m__element {
+  width: 60px;
+  height: 60px;
+  border-radius: 150px;
+  background-color: #fff58f;
+  z-index: 1;
+  bottom: 25%;
+  left: 30%;
+  position: absolute;
+}
+
+.second__m__element,
+.third__m__element {
+  width: 150px;
+  height: 150px;
+  border-radius: 150px;
+  background-color: #1a4341;
+}
+
+.second__m__element {
+  z-index: 3;
+  bottom: -25%;
+  left: 40%;
+  position: absolute;
+  background-color: #824b20;
+}
+
+.third__m__element {
+  z-index: 2;
+  bottom: -25%;
+  right: 40%;
+  position: absolute;
+  background-color: #e08027;
+}
